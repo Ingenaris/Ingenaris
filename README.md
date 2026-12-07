@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.jpg" width="100%" alt="Ingenaris — Software Engineering" />
+  <img src="./ingenaris-latest.png" width="100%" alt="Ingenaris — Software Engineering" />
 
   <h2>Creating the exceptional.<br>Never settling for ordinary.</h2>
   <p>Software Engineering &nbsp; · &nbsp; System Architecture &nbsp; · &nbsp; Digital Design</p>
